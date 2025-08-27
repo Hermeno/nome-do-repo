@@ -1,0 +1,20 @@
+{
+    "name": "herminio/mvc",
+    "description": "\"projecto asecc users info api\"",
+    "type": "project",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Herminio\\Mvc\\": "src/",
+            "App\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Hermeno dev",
+            "email": "herminiomacamo6@gmail.com"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {}
+}
